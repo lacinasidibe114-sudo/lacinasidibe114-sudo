@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:070A10,55:0B2A33,100:0FB5A0&text=Lacina%20Sidib%C3%A9&fontColor=E8F3F1&fontSize=56&fontAlignY=36&desc=%C3%89l%C3%A8ve-ing%C3%A9nieur%20Robotique%20%26%20IA%20%C2%B7%20Autonomie%20mobile%20multimodale&descAlignY=58&descSize=18&animation=fadeIn" alt="Lacina Sidibé : élève-ingénieur Robotique & IA" width="100%" />
 
 <a href="https://lacinasidibe114-sudo.github.io/lacina-portfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=14B8A6&center=true&vCenter=true&width=680&height=46&lines=Navigation+autonome+avec+ROS+2+et+Nav2;Perception+%3A+YOLO%2C+MediaPipe%2C+fusion+LiDAR-cam%C3%A9ra;ros2_control+%3A+du+firmware+Arduino+au+contr%C3%B4leur;Simulation+%E2%86%92+robot+r%C3%A9el+%3A+Gazebo%2C+Isaac+Sim;En+recherche+d'un+PFE+2027+(France+%C2%B7+Canada)" alt="Navigation autonome, perception, ros2_control, simulation vers robot réel" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=14B8A6&center=true&vCenter=true&width=680&height=46&lines=Parler+naturellement+%C3%A0+n%27importe+quel+robot;Robotique+multimodale+%3A+langage%2C+vision%2C+action;Navigation+autonome+avec+ROS+2+et+Nav2;Perception+%3A+YOLO%2C+MediaPipe%2C+fusion+LiDAR-cam%C3%A9ra;ros2_control+%3A+du+firmware+Arduino+au+contr%C3%B4leur;Simulation+%E2%86%92+robot+r%C3%A9el+%3A+Gazebo%2C+Isaac+Sim;En+recherche+d'un+PFE+2027+(France+%C2%B7+Canada)" alt="Robotique multimodale, navigation autonome, perception, ros2_control, simulation vers robot réel" />
 </a>
 
 <p>
@@ -18,12 +18,37 @@
 
 Élève-ingénieur en **dernière année du cycle Robotique & Intelligence Artificielle** à l'Université Euro-Méditerranéenne de Fès, je construis des robots mobiles qui **perçoivent, décident et agissent**, d'abord en simulation puis sur du vrai matériel.
 
-- **Ce que je fais** : navigation autonome (SLAM, AMCL, Nav2), perception humaine (détection de chute, suivi de personne), interfaces `ros2_control` pour moteurs et capteurs.
+- **Ce que je fais** : un système multimodal pour parler naturellement à n'importe quel robot, de la navigation autonome (SLAM, AMCL, Nav2), de la perception humaine (détection de chute, suivi de personne) et des interfaces `ros2_control` pour moteurs et capteurs.
 - **Ma méthode** : mesurer avant de conclure. Comparer plusieurs approches dans un même cadre, analyser les échecs, chiffrer les gains.
 - **Dernier résultat** : optimisation PSO d'un contrôleur flou de poursuite de personne en stage de recherche, avec un **coût de poursuite réduit de 91,7 %** et **zéro collision** sur 6 scénarios.
-- **Je recherche** : un **PFE 2027** en laboratoire ou en R&D sur l'autonomie mobile, la perception robuste ou la robotique multimodale. Basé à Fès, mobile en France et au Canada.
+- **Je recherche** : un **PFE 2027** en laboratoire ou en R&D sur la **robotique multimodale**, la **navigation autonome** ou l'**apprentissage par renforcement**. Basé à Fès, mobile en France et au Canada.
 
-## Projets phares
+## Projet phare : parler à n'importe quel robot
+
+> **Système robotique multimodal** · en cours · projet en binôme · code privé, démonstration sur demande
+
+Aujourd'hui, on pilote un robot avec du code, une manette ou des commandes figées. Je développe un système qui permet de lui **parler comme à une personne** : il écoute, regarde la scène, choisit lui-même la bonne action et l'exécute en toute sûreté. La même couche cognitive doit s'adapter à une tête robotique, un bras, un véhicule autonome ou un humanoïde bipède.
+
+```mermaid
+flowchart LR
+    U(["« Regarde à droite<br/>et dis-moi ce que tu vois »"]) --> STT["Voix → texte<br/>Moonshine"]
+    STT --> LLM["Cerveau<br/>LLM Qwen2.5 3B<br/>appel d'outils"]
+    LLM <--> VLM["Vision<br/>Qwen2.5-VL 3B<br/>JSON typé"]
+    LLM --> SAFE{"Sûreté<br/>validation"}
+    SAFE --> ROS["Outils typés<br/>ROS 2"]
+    ROS --> H["Tête"] & A["Bras · MoveIt 2"] & V["Véhicule · Nav2"] & B["Bipède · RL"]
+    LLM --> TTS["Réponse vocale<br/>Piper"]
+```
+
+- **Aujourd'hui** : chaîne voix → LLM → vision → voix sur PC, modèles 100 % locaux. La vision renvoie un JSON validé par schéma, converti en message ROS 2 typé, en 1,2 à 2 s sur GPU contre plus de 20 s sur CPU au départ.
+- **Mon rôle** : conception et intégration ROS 2 (voix, caméra, VLM, outils du robot), modèle URDF et simulation Gazebo, préparation du déploiement sur Jetson Orin Nano.
+- **La suite** : un catalogue d'outils par plateforme, la navigation autonome (« va dans la cuisine » devient un objectif Nav2) et des compétences motrices apprises par renforcement, appelées par le langage.
+
+<p><a href="https://lacinasidibe114-sudo.github.io/lacina-portfolio/#projet-phare"><img src="https://img.shields.io/badge/Voir_la_d%C3%A9mo_anim%C3%A9e-portfolio-0FB5A0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Voir la démo animée sur le portfolio" /></a></p>
+
+`ROS 2` `LLM` `VLM` `Appel d'outils` `STT/TTS` `Jetson Orin Nano`
+
+## Autres projets phares
 
 <table>
 <tr>
