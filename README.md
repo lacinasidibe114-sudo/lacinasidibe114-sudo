@@ -1,127 +1,159 @@
 <div align="center">
 
-# 👋 Bonjour, je suis Lacina Sidibé
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:070A10,55:0B2A33,100:0FB5A0&text=Lacina%20Sidib%C3%A9&fontColor=E8F3F1&fontSize=56&fontAlignY=36&desc=%C3%89l%C3%A8ve-ing%C3%A9nieur%20Robotique%20%26%20IA%20%C2%B7%20Autonomie%20mobile%20multimodale&descAlignY=58&descSize=18&animation=fadeIn" alt="Lacina Sidibé : élève-ingénieur Robotique & IA" width="100%" />
 
-### 🤖 Robotique mobile · ROS 2 · Systèmes embarqués · Simulation
-
-<p>
-  <a href="https://github.com/lacinasidibe114-sudo">
-    <img src="https://img.shields.io/badge/GitHub-lacinasidibe114--sudo-181717?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=lacinasidibe114-sudo&style=for-the-badge&color=0e75b6" alt="Profile views" />
-</p>
+<a href="https://lacinasidibe114-sudo.github.io/lacina-portfolio/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=14B8A6&center=true&vCenter=true&width=680&height=46&lines=Navigation+autonome+avec+ROS+2+et+Nav2;Perception+%3A+YOLO%2C+MediaPipe%2C+fusion+LiDAR-cam%C3%A9ra;ros2_control+%3A+du+firmware+Arduino+au+contr%C3%B4leur;Simulation+%E2%86%92+robot+r%C3%A9el+%3A+Gazebo%2C+Isaac+Sim;En+recherche+d'un+PFE+2027+(France+%C2%B7+Canada)" alt="Navigation autonome, perception, ros2_control, simulation vers robot réel" />
+</a>
 
 <p>
-  Je développe des systèmes robotiques en combinant <strong>ROS 2</strong>,
-  <strong>C++</strong>, <strong>Python</strong>, <strong>Arduino</strong> et la simulation.
+  <a href="https://lacinasidibe114-sudo.github.io/lacina-portfolio/"><img src="https://img.shields.io/badge/Portfolio-voir_le_site-0FB5A0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://lacinasidibe114-sudo.github.io/lacina-portfolio/#contact"><img src="https://img.shields.io/badge/Contact-me_%C3%A9crire-0B2A33?style=for-the-badge&logo=maildotru&logoColor=white" alt="Contact" /></a>
+  <img src="https://img.shields.io/badge/PFE-2027-D97706?style=for-the-badge" alt="PFE 2027" />
 </p>
 
 </div>
 
----
+## À propos
 
-## 🚀 À propos de moi
+Élève-ingénieur en **dernière année du cycle Robotique & Intelligence Artificielle** à l'Université Euro-Méditerranéenne de Fès, je construis des robots mobiles qui **perçoivent, décident et agissent**, d'abord en simulation puis sur du vrai matériel.
 
-Je conçois des prototypes robotiques capables de percevoir leur environnement,
-communiquer avec leurs composants matériels et se déplacer dans des environnements réels ou simulés.
+- **Ce que je fais** : navigation autonome (SLAM, AMCL, Nav2), perception humaine (détection de chute, suivi de personne), interfaces `ros2_control` pour moteurs et capteurs.
+- **Ma méthode** : mesurer avant de conclure. Comparer plusieurs approches dans un même cadre, analyser les échecs, chiffrer les gains.
+- **Dernier résultat** : optimisation PSO d'un contrôleur flou de poursuite de personne en stage de recherche, avec un **coût de poursuite réduit de 91,7 %** et **zéro collision** sur 6 scénarios.
+- **Je recherche** : un **PFE 2027** en laboratoire ou en R&D sur l'autonomie mobile, la perception robuste ou la robotique multimodale. Basé à Fès, mobile en France et au Canada.
 
-- 🔭 Je travaille sur la robotique mobile et les architectures ROS 2.
-- ⚙️ Je développe des interfaces `ros2_control` pour moteurs, servomoteurs et capteurs.
-- 🧠 J'explore la navigation autonome, la simulation Gazebo et les systèmes cyber-physiques.
-- 🐍 J'utilise Python pour les nœuds, outils et services, et C++ pour les composants temps réel.
-- 🔌 J'intègre Arduino, encodeurs, moteurs DC, IMU et communications série.
-- 🤝 Je suis ouvert aux collaborations autour de la robotique et de l'IA appliquée.
+## Projets phares
 
-## 🧭 Domaines techniques
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Domaine | Technologies |
+### [Perception humaine pour robot d'assistance](https://github.com/lacinasidibe114-sudo/Vision_ws)
+Cinq méthodes de détection de chute de 2025 et une approche *zero-shot* CLIP réimplémentées en nœuds ROS 2 comparables, plus un suivi de personne par logique floue avec fusion LiDAR + caméra.
+
+`ROS 2` `YOLO` `MediaPipe` `CLIP` `Logique floue`
+
+</td>
+<td width="50%" valign="top">
+
+### [Robot différentiel : de Gazebo au réel](https://github.com/lacinasidibe114-sudo/Diff_robot_real)
+Un même modèle pour la simulation et le robot réel : interface `ros2_control` en C++, firmware Arduino avec PID par roue, odométrie et TF.
+
+`C++` `ros2_control` `Arduino` `Gazebo`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Capture the Flag : navigation autonome](https://github.com/lacinasidibe114-sudo/training)
+Stack Nav2 personnalisée (arbres de comportement, lisseur), planificateurs A\* et Dijkstra écrits de zéro et arrêt de sécurité LiDAR à zones.
+
+`Nav2` `AMCL` `A*` `Behavior Trees`
+
+</td>
+<td width="50%" valign="top">
+
+### [HospiBot](https://github.com/lacinasidibe114-sudo/hospibot)
+Projet d'équipe : robot de guidage hospitalier avec SLAM, Nav2 et pilotage par interface web et application mobile. Mon rôle : développement robotique.
+
+`Nav2` `SLAM` `Flask` `Gazebo`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Manipulation avec MoveIt 2](https://github.com/lacinasidibe114-sudo/Arm_manipulator-)
+Bras 6 axes avec pince et buste humanoïde à 13 articulations : URDF, configuration MoveIt 2, contrôleur de trajectoire et simulation Gazebo.
+
+`MoveIt 2` `URDF/Xacro` `ros2_control`
+
+</td>
+<td width="50%" valign="top">
+
+### [Locomotion quadrupède par RL](https://github.com/lacinasidibe114-sudo/my_robot)
+Politique de marche du Unitree Go2 entraînée avec PPO dans Isaac Lab, sur sol plat puis terrain accidenté avec curriculum.
+
+`Isaac Lab` `PPO` `PyTorch`
+
+</td>
+</tr>
+</table>
+
+## Tous les dépôts
+
+| Domaine | Dépôts |
 |---|---|
-| Robotique | ROS 2, `ros2_control`, navigation, URDF/Xacro, TF |
-| Logiciel | C++, Python, architecture modulaire, API REST |
-| Matériel | Arduino, moteurs DC, servomoteurs, encodeurs, MPU6050 |
-| Simulation | Gazebo, Unity, environnements robotisés |
-| Outils | Linux, Git, GitHub, VS Code, Make |
+| **Navigation et SLAM** | [Diff_robot_real](https://github.com/lacinasidibe114-sudo/Diff_robot_real) · [Tuto](https://github.com/lacinasidibe114-sudo/Tuto) (SLAM 2D/3D) · [refaire](https://github.com/lacinasidibe114-sudo/refaire) (fusion EKF) · [training](https://github.com/lacinasidibe114-sudo/training) (Capture the Flag) |
+| **Perception et IA** | [Vision_ws](https://github.com/lacinasidibe114-sudo/Vision_ws) · [fall_robot](https://github.com/lacinasidibe114-sudo/fall_robot) |
+| **Robots de service** | [hospibot](https://github.com/lacinasidibe114-sudo/hospibot) · [unity_ros2_ws](https://github.com/lacinasidibe114-sudo/unity_ros2_ws) |
+| **Manipulation** | [Arm_manipulator-](https://github.com/lacinasidibe114-sudo/Arm_manipulator-) |
+| **Simulation et RL** | [my_robot](https://github.com/lacinasidibe114-sudo/my_robot) (Isaac Lab) · [Drone](https://github.com/lacinasidibe114-sudo/Drone) (PX4) |
+| **Boîte à outils `ros2_control`** | [jga25_hardware](https://github.com/lacinasidibe114-sudo/jga25_hardware) · [servo_moteur](https://github.com/lacinasidibe114-sudo/servo_moteur) · [mpu6050_hardware](https://github.com/lacinasidibe114-sudo/mpu6050_hardware) · [battery_hardware](https://github.com/lacinasidibe114-sudo/battery_hardware) · [pca_servo_hardware](https://github.com/lacinasidibe114-sudo/pca_servo_hardware) |
+| **Fondamentaux et outillage** | [ros2_ws](https://github.com/lacinasidibe114-sudo/ros2_ws) · [ros2_docker_project](https://github.com/lacinasidibe114-sudo/ros2_docker_project) |
 
-## 📌 Projets récents
-
-### 🤖 [Diff_robot_real](https://github.com/lacinasidibe114-sudo/Diff_robot_real)
-
-Workspace ROS 2 pour un robot mobile différentiel, avec simulation Gazebo,
-pilotage matériel réel, firmware Arduino, encodeurs, PID, odométrie et TF.
-
-`ROS 2` · `C++` · `Python` · `Gazebo` · `Arduino`
-
-### 🏥 [HospiBot](https://github.com/lacinasidibe114-sudo/hospibot)
-
-Système de navigation robotique hospitalière combinant robotique mobile,
-simulation, interfaces utilisateur et services d'intelligence artificielle.
-
-`ROS 2` · `Python` · `Gazebo` · `API REST`
-
-### 🎛️ [servo_moteur](https://github.com/lacinasidibe114-sudo/servo_moteur)
-
-Interface ROS 2 `ros2_control` pour piloter une tête robotique Pan/Tilt
-avec deux servomoteurs et un Arduino.
-
-`C++` · `ROS 2` · `ros2_control` · `Arduino`
-
-### ⚙️ [jga25_hardware](https://github.com/lacinasidibe114-sudo/jga25_hardware)
-
-Interface matérielle ROS 2 pour un moteur CC JGA25-370 avec encodeur,
-pont en H L298N et boucle de vitesse PID.
-
-`C++` · `ROS 2` · `Encodeur` · `PID`
-
-### 🔗 [unity_ros2_ws](https://github.com/lacinasidibe114-sudo/unity_ros2_ws)
-
-Workspace dédié à l'intégration entre Unity et ROS 2 pour la simulation 3D
-et l'expérimentation robotique immersive.
-
-`Python` · `ROS 2` · `Unity` · `Simulation`
-
-## 🏗️ Architecture de travail
+## Comment je construis un robot
 
 ```mermaid
 flowchart LR
-    S[Capteurs] --> R[ROS 2]
-    R --> L[Logique C++ / Python]
-    L --> H[ros2_control]
-    H --> A[Arduino / Actionneurs]
-    R <--> G[Gazebo / Unity]
+    subgraph P["Percevoir"]
+        S["LiDAR · RGB-D · IMU · encodeurs"]
+        V["YOLO · MediaPipe · CLIP"]
+    end
+    subgraph D["Décider"]
+        L["SLAM · AMCL · EKF"]
+        N["Nav2 · A* · logique floue"]
+    end
+    subgraph A["Agir"]
+        C["ros2_control"]
+        F["Firmware Arduino · PID"]
+    end
+    S --> V --> L --> N --> C --> F
+    F -.->|odométrie, états| L
+    SIM["Gazebo · Isaac Sim · Unity"] <-.->|même code, sim → réel| C
 ```
 
-Cette architecture sépare la perception, la logique applicative, la communication
-ROS 2, le contrôle matériel et la simulation afin de faciliter les tests et l'évolution des projets.
+## Recherche : PSO + contrôleur flou
 
-## 🧰 Technologies
+Stage au Laboratoire de Mathématiques de l'UEMF (juin à août 2026) : optimisation par essaim particulaire (PSO) des fonctions d'appartenance d'un contrôleur flou de Mamdani pour la poursuite de personne, sans toucher à la base de règles.
+
+| Indicateur | Avant PSO | Après PSO |
+|---|---|---|
+| Coût de poursuite (entraînement) | 17,92 | **1,49** (−91,7 %) |
+| Gain en validation | — | **−95,4 %**, sans surapprentissage |
+| Perte de cible sur les traversées | 26 à 90 % | **0 %** |
+| Collisions | présentes | **éliminées sur 6/6 scénarios** |
+
+Simulation réaliste (champ de vision ±33°, latence 0,3 s, bruit de mesure), 15 paramètres optimisés, graines fixes pour une reproductibilité totale.
+
+## Outils
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,arduino,unity,linux,git,github,vscode" alt="Technologies" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,c,arduino,raspberrypi,linux,docker,git,opencv,pytorch,unity,matlab,blender,cmake&perline=14" alt="C++, Python, C, Arduino, Raspberry Pi, Linux, Docker, Git, OpenCV, PyTorch, Unity, MATLAB, Blender, CMake" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ROS%202-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2" />
-  <img src="https://img.shields.io/badge/Gazebo-Simulation-orange?style=for-the-badge" alt="Gazebo" />
-  <img src="https://img.shields.io/badge/Robotics-Mobile%20Robots-0e75b6?style=for-the-badge" alt="Robotics" />
+  <img src="https://img.shields.io/badge/ROS_2-Humble_%C2%B7_Jazzy-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2" />
+  <img src="https://img.shields.io/badge/Nav2-SLAM_%C2%B7_AMCL-0B7285?style=flat-square" alt="Nav2" />
+  <img src="https://img.shields.io/badge/MoveIt_2-manipulation-1E40AF?style=flat-square" alt="MoveIt 2" />
+  <img src="https://img.shields.io/badge/ros2__control-hardware-0F766E?style=flat-square" alt="ros2_control" />
+  <img src="https://img.shields.io/badge/Gazebo-Fortress_%C2%B7_Harmonic-F58113?style=flat-square" alt="Gazebo" />
+  <img src="https://img.shields.io/badge/Isaac-Sim_%C2%B7_Lab-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="Isaac Sim et Isaac Lab" />
+  <img src="https://img.shields.io/badge/YOLO-Ultralytics-111F68?style=flat-square" alt="YOLO" />
 </p>
 
-## 📊 Activité GitHub
+## Activité
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lacinasidibe114-sudo&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Statistiques GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lacinasidibe114-sudo&layout=compact&hide_border=true&theme=transparent" alt="Langages principaux" />
-</div>
-
----
-
-> Construire des robots fiables en reliant le logiciel, le matériel et la simulation.
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lacinasidibe114-sudo&bg_color=0d1117&color=8b949e&line=14b8a6&point=e8f3f1&area=true&area_color=0fb5a0&hide_border=true&radius=8" alt="Graphique d'activité GitHub" width="100%" />
+</p>
 
 <div align="center">
 
-### Merci pour votre visite ⭐
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0FB5A0,45:0B2A33,100:070A10" width="100%" alt="" />
 
-<a href="https://github.com/lacinasidibe114-sudo?tab=repositories">
-  <img src="https://img.shields.io/badge/Découvrir%20mes%20projets-181717?style=for-the-badge&logo=github" alt="Découvrir mes projets" />
-</a>
+<sub>Construire des robots fiables en reliant logiciel, matériel et simulation.</sub>
 
 </div>
