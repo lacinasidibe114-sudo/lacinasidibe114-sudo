@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:070A10,55:0B2A33,100:0FB5A0&text=Lacina%20Sidib%C3%A9&fontColor=E8F3F1&fontSize=56&fontAlignY=36&desc=%C3%89l%C3%A8ve-ing%C3%A9nieur%20Robotique%20%26%20IA%20%C2%B7%20Autonomie%20mobile%20multimodale&descAlignY=58&descSize=18&animation=fadeIn" alt="Lacina Sidibé : élève-ingénieur Robotique & IA" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:070A10,55:0B2A33,100:0FB5A0&text=Lacina%20Sidib%C3%A9&fontColor=E8F3F1&fontSize=56&fontAlignY=36&desc=%C3%89tudiant%20ing%C3%A9nieur%20%C2%B7%20Robotique%2C%20Cobotique%20%26%20IA&descAlignY=58&descSize=18&animation=fadeIn" alt="Lacina Sidibé : étudiant ingénieur Robotique, Cobotique et IA" width="100%" />
 
 <a href="https://lacinasidibe114-sudo.github.io/lacina-portfolio/">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=14B8A6&center=true&vCenter=true&width=680&height=46&lines=Parler+naturellement+%C3%A0+n%27importe+quel+robot;Robotique+multimodale+%3A+langage%2C+vision%2C+action;Navigation+autonome+avec+ROS+2+et+Nav2;Perception+%3A+YOLO%2C+MediaPipe%2C+fusion+LiDAR-cam%C3%A9ra;ros2_control+%3A+du+firmware+Arduino+au+contr%C3%B4leur;Simulation+%E2%86%92+robot+r%C3%A9el+%3A+Gazebo%2C+Isaac+Sim;En+recherche+d'un+PFE+2027+(France+%C2%B7+Canada)" alt="Robotique multimodale, navigation autonome, perception, ros2_control, simulation vers robot réel" />
@@ -16,7 +16,7 @@
 
 ## À propos
 
-Élève-ingénieur en **dernière année du cycle Robotique & Intelligence Artificielle** à l'Université Euro-Méditerranéenne de Fès, je construis des robots mobiles qui **perçoivent, décident et agissent**, d'abord en simulation puis sur du vrai matériel.
+Étudiant ingénieur en **dernière année du cycle Robotique, Cobotique et Intelligence Artificielle** à l'Université Euro-Méditerranéenne de Fès, je construis des robots mobiles qui **perçoivent, décident et agissent**, d'abord en simulation puis sur du vrai matériel.
 
 - **Ce que je fais** : un système multimodal pour parler naturellement à n'importe quel robot, de la navigation autonome (SLAM, AMCL, Nav2), de la perception humaine (détection de chute, suivi de personne) et des interfaces `ros2_control` pour moteurs et capteurs.
 - **Ma méthode** : mesurer avant de conclure. Comparer plusieurs approches dans un même cadre, analyser les échecs, chiffrer les gains.
@@ -142,7 +142,7 @@ flowchart LR
 
 ## Recherche : PSO + contrôleur flou
 
-Stage au Laboratoire de Mathématiques de l'UEMF (juin à août 2026) : optimisation par essaim particulaire (PSO) des fonctions d'appartenance d'un contrôleur flou de Mamdani pour la poursuite de personne, sans toucher à la base de règles.
+Stage de 2e année au laboratoire LMSD de l'Université Sidi Mohamed Ben Abdellah, à Fès (juin à août 2026) : optimisation par essaim particulaire (PSO) des fonctions d'appartenance d'un contrôleur flou de Mamdani pour la poursuite de personne, sans toucher à la base de règles.
 
 | Indicateur | Avant PSO | Après PSO |
 |---|---|---|
